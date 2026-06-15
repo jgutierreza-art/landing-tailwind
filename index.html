@@ -1,172 +1,19 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Agency</title>
-
-   
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-
-<body class="bg-gray-100">
-
-    
-    <nav class="bg-white shadow-md">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <h1 class="text-2xl font-bold text-blue-600">
-                Digital Agency
-            </h1>
-
-            <ul class="flex gap-6">
-                <li><a href="#" class="hover:text-blue-600">Inicio</a></li>
-                <li><a href="#" class="hover:text-blue-600">Servicios</a></li>
-                <li><a href="#" class="hover:text-blue-600">Contacto</a></li>
-            </ul>
-
-            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-800 transition">
-                Comenzar
-            </button>
-        </div>
-    </nav>
-
-    
-    <section class="container mx-auto px-6 py-20">
-        <div class="grid md:grid-cols-2 gap-10 items-center">
-
-            <div>
-                <h2 class="text-5xl font-bold mb-6">
-                    Creamos Sitios Web Modernos
-                </h2>
-
-                <p class="text-gray-600 mb-6">
-                    Diseñamos páginas web profesionales y responsivas para empresas,
-                    emprendimientos y negocios digitales.
-                </p>
-
-                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-800 transition">
-                    Solicitar Proyecto
-                </button>
-            </div>
-
-            <div>
-                <img
-                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
-                    alt="Desarrollo Web"
-                    class="rounded-xl shadow-lg">
-            </div>
-
-        </div>
-    </section>
-
-    
-    <section class="container mx-auto px-6 py-16">
-
-        <h2 class="text-3xl font-bold text-center mb-10">
-            Nuestros Servicios
-        </h2>
-
-        <div class="grid md:grid-cols-3 gap-8">
-
-            <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                <h3 class="text-xl font-bold mb-3">
-                    Diseño Web
-                </h3>
-
-                <p>
-                    Páginas modernas, rápidas y adaptables a cualquier dispositivo.
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                <h3 class="text-xl font-bold mb-3">
-                    Marketing Digital
-                </h3>
-
-                <p>
-                    Estrategias para mejorar tu presencia en internet.
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                <h3 class="text-xl font-bold mb-3">
-                    Desarrollo Web
-                </h3>
-
-                <p>
-                    Sistemas y aplicaciones web modernas para tu negocio.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-    
-    <section class="bg-blue-600 text-white py-16">
-
-        <div class="container mx-auto grid md:grid-cols-3 gap-8 text-center">
-
-            <div>
-                <h3 class="text-4xl font-bold">150+</h3>
-                <p>Clientes</p>
-            </div>
-
-            <div>
-                <h3 class="text-4xl font-bold">320+</h3>
-                <p>Proyectos</p>
-            </div>
-
-            <div>
-                <h3 class="text-4xl font-bold">10</h3>
-                <p>Años de experiencia</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    
-    <section class="container mx-auto px-6 py-20">
-
-        <h2 class="text-3xl font-bold text-center mb-10">
-            Contáctanos
-        </h2>
-
-        <form class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow-lg">
-
-            <input
-                type="text"
-                placeholder="Nombre"
-                class="w-full border p-3 rounded-lg mb-4">
-
-            <input
-                type="email"
-                placeholder="Correo electrónico"
-                class="w-full border p-3 rounded-lg mb-4">
-
-            <textarea
-                rows="5"
-                placeholder="Escribe tu mensaje"
-                class="w-full border p-3 rounded-lg mb-4"></textarea>
-
-            <button
-                type="submit"
-                class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-800 transition">
-
-                Enviar Mensaje
-
-            </button>
-
-        </form>
-
-    </section>
-    
-    <footer class="bg-gray-900 text-white text-center py-6">
-        <p>
-            © 2026 Digital Agency - Todos los derechos reservados
-        </p>
-    </footer>
-
+<body>
+    <div class="tarjeta">
+        <h2>Suma de dos números</h2>
+        <input type="text" id="inputNum1" placeholder="coloca el numero 1">
+        <input type="text" id="inputNum2" placeholder="coloca el numero 2">
+        <button id="idBoton">Click</button>
+        <div class="contenedor-resultado" id="idResultado">Aquí irá el resultado</div>
+    </div>
 </body>
 </html>
